@@ -19,12 +19,12 @@ int main(void)
         return 1;
     }
     WSADATA wsaData;
-    erStat = WSAStartup(MAKEWORD(2, 2), &wsaData);
+    erStat = WSAStartup(MAKEWORD(2, 2), &wsaData); 
     if (erStat != 0) {
         cout << "Error WinSock version initialzaion #";
         cout << WSAGetLastError();
         return 1;
-    }
+    } 
     else
         cout << "WinSock is initialized" << endl;
     SOCKET ServSock = socket(AF_INET, SOCK_STREAM, 0);
